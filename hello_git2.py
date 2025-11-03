@@ -1,4 +1,4 @@
 print("New Hello Git Klk")
-Saludos = "Buenas tardes"
+Saludo = "Buenas tardes"
 Nombre = "Ismael Dominici"
-print(Saludos, Nombre) 
+print(Saludo) 
